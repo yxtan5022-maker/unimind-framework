@@ -2,7 +2,7 @@
 *Version: v0.1-preprint | **License: MIT | **Status*: Work in Progress
 ## Overview
 UniMind is a cross-language middleware framework targeting the compatibility gap between classical AI workloads and heterogeneous quantum-classical backends. Core components include:
-1. An LLM-driven orchestration layer for intent interpretation and topology-aware code generation
+1. An LLM-driven orchestration layer for intent interpretation and topology-aware code generation.
 2. Unibit: A classical preprocessing representation for standardized quantum angle encoding
 3. A multi-backend mapping engine supporting Qiskit, CUDA-Q, and classical simulation
 ## Current Status
